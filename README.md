@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://hridhin-varkey-joseph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-d9b98c?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/hridhin-varkey-joseph-514b6b407"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3Ahridhinvarkeyjoseph+-user%3Ahridhinvarkeyjoseph"><img src="https://img.shields.io/badge/My_pull_requests-a371f7?style=for-the-badge&logo=git&logoColor=white" alt="My pull requests"></a>
   <img src="https://img.shields.io/badge/Newton_School_of_Technology-S--VYASA-f5a623?style=for-the-badge" alt="Newton School of Technology, S-VYASA">
